@@ -16,6 +16,11 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        preset:
+          "border border-border bg-card text-foreground hover:border-primary/40 hover:bg-secondary",
+        used: "bg-secondary text-primary hover:bg-accent",
+        waste: "bg-transparent text-muted-foreground hover:bg-danger-soft hover:text-destructive",
+        cook: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-none",
       },
       size: {
         default: "h-9 px-4 py-2",

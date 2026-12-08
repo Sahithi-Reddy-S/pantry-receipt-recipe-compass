@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep fridge calculations, receipt parsing, and fallback recipes in browser-safe pure helpers so the same rules can be tested independently.
+- Persist only fridge inventory and impact counters locally; optional Gemini keys remain in memory for the current session and are sent only to a same-origin server function, never persisted or logged.
+- Validate Gemini output against the exact supplied ingredients and fall back to local recipes on any provider failure so the demo never depends on an API key.
